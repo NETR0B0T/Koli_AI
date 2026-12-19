@@ -9,3 +9,8 @@ checkpoints/
 *.pt
 *.pth
 *.safetensors
+
+# Training data
+chatlog.txt
+chatlog_aug.txt
+evidences.txt
